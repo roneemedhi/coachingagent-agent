@@ -1,0 +1,3 @@
+export function scoreLead({goal,timeline,budget}){let s=0;const g={revenue:35,career:30,health:25,explore:5};s+=g[goal]||0;const t={now:35,month:20,later:5};s+=t[timeline]||0;const b={ready:30,plan:15,free:0};s+=b[budget]||0;return{score:s,label:s>=75?'Hot':s>=45?'Warm':'Cold',next:s>=75?'Offer discovery call slots':s>=45?'Send programme details, offer call':'Share free resource, nurture monthly'}}
+export function enquiryCheck(e){return Boolean(e&&e.name&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e.email||'')&&e.message)}
+export const SLOTS=['Today 4:00 pm','Today 6:30 pm','Tomorrow 10:00 am','Tomorrow 12:30 pm','Tomorrow 5:00 pm','Day after 11:00 am'];

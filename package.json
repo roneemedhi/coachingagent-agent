@@ -1,0 +1,12 @@
+{
+  "name": "coachingagent-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Qualifies fit, goal and budget, answers programme FAQs, and books confirmed discovery calls that show up.",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "build": "node -e \"console.log('static app, no build step, publish folder as-is')\"",
+    "serve": "python3 -m http.server 8814"
+  }
+}
