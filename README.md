@@ -2,7 +2,9 @@
 
 Qualifies fit, goal and budget, answers programme FAQs, and books confirmed discovery calls that show up.
 
-- Proposed live URL (not published yet): https://coachingagent.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://coachingagent.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/coachingagent-agent` (not created yet)
 - Buyer: High-ticket coaches, consultants and cohort programmes
 - Pricing: ₹14,999 / $299 pilot month, then ₹19,999 / $399/mo
