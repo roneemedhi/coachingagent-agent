@@ -20,4 +20,4 @@ Qualifies fit, goal and budget, answers programme FAQs, and books confirmed disc
 ## Publish (only after Ronee approval)
 Create public repo `roneemedhi/coachingagent-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `coachingagent.productbyronee.me`, workers_dev true), verify title, footer, demo, booking and `/health.json` in a fresh tab. Note Cloudflare Pages soft project limit, Workers route preferred.
 
-Footer: © Ronee Medhi · productbyronee.me · LinkedIn
+© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
