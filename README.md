@@ -1,23 +1,51 @@
 # Coaching FrontDesk Agent
 
-Qualifies fit, goal and budget, answers programme FAQs, and books confirmed discovery calls that show up.
+> FrontDesk AI agent demo for coaching businesses.
+
+Coaches lose good enquiries when replies are slow or unqualified. This simulated demo shows how an agent could qualify fit, goal and budget, answer programme questions, and book discovery calls.
 
 🚀 **Live Interactive Demo:** [Launch App](https://coachingagent.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-- Proposed repo: `roneemedhi/coachingagent-agent` (not created yet)
-- Buyer: High-ticket coaches, consultants and cohort programmes
-- Pricing: ₹14,999 / $299 pilot month, then ₹19,999 / $399/mo
-- Kill criteria: Kill if 30 coach conversations yield fewer than 2 paid pilots, or qualified-call show rate stays under 50% over 30 calls.
-- Status: local simulated demo, enquiry-only, no payments, no live messaging, no hardcoded password. Bookings and enquiries save to browser localStorage only; admin inbox exports JSON and CSV.
+![Coaching FrontDesk Agent live demo home screen](docs/preview-desktop.jpg)
 
-## Run locally
-`npm run serve` then open http://localhost:8814
+## Overview
 
-## Test
-`npm test`
+A local simulated demo, enquiry-only. It does not send live messages and takes no payments. Bookings and enquiries in the demo save to browser localStorage only.
 
-## Publish (only after Ronee approval)
-Create public repo `roneemedhi/coachingagent-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `coachingagent.productbyronee.me`, workers_dev true), verify title, footer, demo, booking and `/health.json` in a fresh tab. Note Cloudflare Pages soft project limit, Workers route preferred.
+## Who it is for
 
-© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
+Coaches, consultants and cohort programmes evaluating a front-desk agent for enquiries and discovery calls.
+
+## Key Capabilities
+
+- Qualify fit, goal and budget on each enquiry.
+- Answer programme FAQs in the simulated flow.
+- Book confirmed discovery calls with reminders in the demo.
+- Save demo bookings and enquiries locally in the browser.
+
+## Tech Stack
+
+Static HTML and JavaScript, with `wrangler.jsonc` for Cloudflare Workers static assets.
+
+## Quickstart
+
+```bash
+npm run serve
+```
+
+Then open http://localhost:8814
+
+Run the tests with:
+
+```bash
+npm test
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, describe how you tested them, and never commit secrets, API keys or personal information.
+
+## Licence
+
+All rights reserved. No licence file is included in this repository, so please ask before reusing the code.
